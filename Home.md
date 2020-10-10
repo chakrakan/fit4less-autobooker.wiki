@@ -1,4 +1,25 @@
-Welcome to the fit4less-autobooker wiki!
+Welcome to the fit4less-autobooker wiki! Updated as of Oct 10, 2020
+
+> NOTE: 
+```
+To help stop the spread of COVID-19, the Government of Ontario has implemented a mandatory 28-day closure in Ottawa, Toronto and Peel Region.
+
+Although we are sad to be apart again, we know that it is for the health and safety of all Canadians. 
+
+Effective Saturday, October 10 at 12:01am your Home Club will be closed until further notice. 
+
+All future workout bookings at clubs in these areas will be cancelled, and we will inform Members when bookings become available again.
+```
+
+### Currently Open Time-Slots
+
+- 8:00AM
+- 9:30AM
+- 11:00AM
+- 12:30AM
+- 2:00PM
+- 3:30PM
+- 5:00PM
 
 ### List of Clubs
 
