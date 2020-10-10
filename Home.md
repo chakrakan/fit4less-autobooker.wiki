@@ -1,4 +1,6 @@
-Welcome to the fit4less-autobooker wiki! Updated as of Oct 10, 2020
+Welcome to the fit4less-autobooker wiki! 
+
+_Updated as of Oct 10, 2020_
 
 > NOTE: 
 ```
